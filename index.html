@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lantern Shadows — Light and Shadow Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lantern Shadows</h1>
+    <p>Classroom light lab: move the lamp, change the object, measure the shadow.</p>
+  </header>
+  <main>
+    <section class="controls">
+      <div class="control-group">
+        <label for="lightX">Lamp position</label>
+        <input type="range" id="lightX" min="40" max="280" value="80">
+        <span id="lightXVal">80</span>
+      </div>
+      <div class="control-group">
+        <label for="lightY">Lamp height</label>
+        <input type="range" id="lightY" min="40" max="180" value="70">
+        <span id="lightYVal">70</span>
+      </div>
+      <div class="control-group">
+        <label for="objHeight">Object height</label>
+        <input type="range" id="objHeight" min="40" max="160" value="100">
+        <span id="objHeightVal">100</span>
+      </div>
+      <div class="control-group">
+        <label for="objX">Object distance from wall</label>
+        <input type="range" id="objX" min="200" max="420" value="320">
+        <span id="objXVal">320</span>
+      </div>
+      <div class="control-group">
+        <label for="wallX">Wall position</label>
+        <input type="range" id="wallX" min="450" max="560" value="520">
+        <span id="wallXVal">520</span>
+      </div>
+      <button id="resetBtn" type="button">Reset to defaults</button>
+    </section>
+    <section class="lab">
+      <canvas id="labCanvas" width="600" height="400" aria-label="Shadow laboratory diagram"></canvas>
+      <div class="readout">
+        <div><strong>Shadow length:</strong> <span id="shadowLen">—</span> px</div>
+        <div><strong>Object-to-wall:</strong> <span id="distWall">—</span> px</div>
+        <div><strong>Lamp-to-object:</strong> <span id="distLamp">—</span> px</div>
+        <p class="note" id="note">Move the sliders to change the shadow.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>All measurements stay in this browser. No account needed.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
